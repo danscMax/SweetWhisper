@@ -11,7 +11,7 @@
 **Голосовой ввод для Windows и Android. Речь распознаётся прямо на вашем устройстве: без интернета, без подписки, голос никуда не уходит.**
 
 <!-- Версии в бейджах правятся руками при каждом релизе. -->
-[![Скачать для Windows](https://img.shields.io/badge/Скачать_для_Windows-0.20.14-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe)
+[![Скачать для Windows](https://img.shields.io/badge/Скачать_для_Windows-0.20.15-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe)
 [![RuStore](https://img.shields.io/badge/Android-RuStore-0077FF?style=for-the-badge&logo=android&logoColor=white)](https://www.rustore.ru/catalog/app/app.sweetwhisper.android)
 [![Скачать APK](https://img.shields.io/badge/Android_APK-3.58-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper.apk)
 
@@ -76,9 +76,9 @@
 
 - Диктовка с клавиатуры бесплатна и без лимитов — русский тоже
 - Всё считается на телефоне: звук не сохраняется и никуда не уходит
-- GigaAM сама ставит запятые и заглавные буквы
-- Модель подбирается под ваш телефон при первом запуске
-- Плавающая кнопка над любым полем, плитка в шторке, виджет
+- GigaAM сама ставит запятые и заглавные буквы; модель подбирается под телефон при первом запуске
+- Перенос настроек по 6-значному коду со сквозным шифрованием, тема AMOLED, 12 готовых образов
+- В Pro: плавающая кнопка поверх любого поля, фоновая расшифровка голосовых до 30 минут через «Поделиться», локальный Умный редактор, ИИ-корректор и голосовые команды правки
 - Без рекламы, без аккаунта, без трекеров
 
 [Как установить и включить клавиатуру — пошагово →](https://sweetwhisper.app/android/)
@@ -99,8 +99,8 @@
 
 | Платформа | Файл | Размер | С сайта | С GitHub |
 |---|---|---|---|---|
-| **Windows 10/11** · установщик | `SweetWhisper-Setup.exe` | 32,1 МБ | [скачать](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe) | [v0.20.14](../../releases/tag/v0.20.14) |
-| **Windows 10/11** · portable | `SweetWhisper-Portable.zip` | 54,1 МБ | [скачать](https://sweetwhisper.app/dl/SweetWhisper-Portable.zip) | [v0.20.14](../../releases/tag/v0.20.14) |
+| **Windows 10/11** · установщик | `SweetWhisper-Setup.exe` | 32,4 МБ | [скачать](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe) | [v0.20.15](../../releases/tag/v0.20.15) |
+| **Windows 10/11** · portable | `SweetWhisper-Portable.zip` | 54,6 МБ | [скачать](https://sweetwhisper.app/dl/SweetWhisper-Portable.zip) | [v0.20.15](../../releases/tag/v0.20.15) |
 | **Android 9+** · APK | `SweetWhisper.apk` | 59,0 МБ | [скачать](https://sweetwhisper.app/dl/SweetWhisper.apk) | [android-v3.58](../../releases/tag/android-v3.58) |
 | **Android 9+** · магазин | RuStore | — | [открыть в RuStore](https://www.rustore.ru/catalog/app/app.sweetwhisper.android) | — |
 
@@ -120,7 +120,7 @@
 | Расшифровка аудио и видео, субтитры SRT/VTT, разделение говорящих | — | ✅ |
 | Плавающая кнопка диктовки на Android | — | ✅ |
 
-**Pro — разовая покупка, не подписка.** Один ключ открывает Pro и на компьютере, и на телефоне. Сначала можно попробовать бесплатно: на компьютере — 14 дней, на телефоне — первые 200 диктовок плавающей кнопкой. Карта и регистрация не нужны. [Сколько стоит и что входит →](https://sweetwhisper.app/buy/)
+**Pro — разовая покупка, не подписка.** Один ключ открывает Pro и на компьютере, и на телефоне. Сначала можно попробовать бесплатно: на компьютере — 14 дней, на телефоне — минимум неделю и 200 диктовок с Pro (до месяца). Карта и регистрация не нужны. [Сколько стоит и что входит →](https://sweetwhisper.app/buy/)
 
 ## Что нужно для работы
 

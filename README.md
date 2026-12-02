@@ -11,7 +11,7 @@
 **Voice typing for Windows and Android. Speech is recognized right on your device: no internet, no subscription, your voice never leaves it.**
 
 <!-- Badge versions are edited by hand on each release. -->
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0.20.14-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0.20.15-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe)
 [![Android APK](https://img.shields.io/badge/Android_APK-3.58-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper.apk)
 
 ![Offline](https://img.shields.io/badge/recognition-on--device-2ea44f)
@@ -75,9 +75,9 @@ It's a voice keyboard: you dictate right where you normally type. Open a chat, t
 
 - Dictation from the keyboard is free, with no limits
 - Everything runs on the phone: audio is not saved and never leaves it
-- 99 languages; GigaAM adds commas and capitals to Russian by itself
-- The model is matched to your phone on first launch
-- Floating button over any field, quick-settings tile, widget
+- 99 languages; GigaAM adds commas and capitals to Russian by itself, and the right model is matched to your phone on first launch
+- End-to-end encrypted settings transfer by 6-digit code, pure-black AMOLED theme, 12 ready keyboard looks
+- In Pro: floating button over any field, offline background transcription of shared voice notes up to 30 min, on-device Smart Editor, AI corrector, and voice editing commands
 - No ads, no account, no trackers
 
 [How to install it and enable the keyboard, step by step →](https://sweetwhisper.app/en/android/)
@@ -98,8 +98,8 @@ It's a voice keyboard: you dictate right where you normally type. Open a chat, t
 
 | Platform | File | Size | From the site | From GitHub |
 |---|---|---|---|---|
-| **Windows 10/11** · installer | `SweetWhisper-Setup.exe` | 32.1 MB | [download](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe) | [v0.20.14](../../releases/tag/v0.20.14) |
-| **Windows 10/11** · portable | `SweetWhisper-Portable.zip` | 54.1 MB | [download](https://sweetwhisper.app/dl/SweetWhisper-Portable.zip) | [v0.20.14](../../releases/tag/v0.20.14) |
+| **Windows 10/11** · installer | `SweetWhisper-Setup.exe` | 32.4 MB | [download](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe) | [v0.20.15](../../releases/tag/v0.20.15) |
+| **Windows 10/11** · portable | `SweetWhisper-Portable.zip` | 54.6 MB | [download](https://sweetwhisper.app/dl/SweetWhisper-Portable.zip) | [v0.20.15](../../releases/tag/v0.20.15) |
 | **Android 9+** · APK | `SweetWhisper.apk` | 59.0 MB | [download](https://sweetwhisper.app/dl/SweetWhisper.apk) | [android-v3.58](../../releases/tag/android-v3.58) |
 
 The site and Releases serve the very same file, byte for byte. The site links always point at the newest build, while [Releases](../../releases) keep older versions and checksums. No sign-up needed.
@@ -118,7 +118,7 @@ The site and Releases serve the very same file, byte for byte. The site links al
 | Audio and video transcription, SRT/VTT subtitles, speaker labels | — | ✅ |
 | Floating dictation button on Android | — | ✅ |
 
-**Pro is a one-time purchase, not a subscription.** One key unlocks Pro on both the computer and the phone. Try it free first: 14 days on the computer, the first 200 floating-button dictations on the phone. No card, no sign-up. [Price and what's included →](https://sweetwhisper.app/en/buy/)
+**Pro is a one-time purchase, not a subscription.** One key unlocks Pro on both the computer and the phone. Try it free first: 14 days on the computer, and at least a week plus 200 Pro dictations (up to a month) on the phone. No card, no sign-up. [Price and what's included →](https://sweetwhisper.app/en/buy/)
 
 ## System requirements
 
