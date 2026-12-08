@@ -59,6 +59,8 @@ No copying, no switching windows, no voice sent to the cloud.
 </tr>
 </table>
 
+> **24-second video demos:** [Offline voice typing on Windows](https://sweetwhisper.app/en/#how) | [Offline meetings, speaker transcript and AI summary](https://sweetwhisper.app/en/#meetings)
+
 - 🎙️ **Dictate into any window** — hold a key or toggle recording on and off
 - 🧠 **Three engines to choose from** — Whisper, Parakeet and GigaAM; GPU acceleration on NVIDIA, AMD and Intel
 - 🗣️ **Voice commands** — "Kitty, undo", "Kitty, open notepad"
@@ -86,6 +88,8 @@ It's an offline voice keyboard and a full-fledged meeting assistant (beta). Open
 - No ads, no account, no trackers
 
 [How to install it and enable the keyboard, step by step →](https://sweetwhisper.app/en/android/)
+
+> **24-second video demos:** [Offline voice keyboard and meetings on Android](https://sweetwhisper.app/en/android/#screens)
 
 ## How it compares
 
