@@ -12,7 +12,7 @@
 
 <!-- Badge versions are edited by hand on each release. -->
 [![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0.20.16-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe)
-[![Android APK](https://img.shields.io/badge/Android_APK-3.58-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper.apk)
+[![Android APK](https://img.shields.io/badge/Android_APK-3.59-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper.apk)
 
 ![Offline](https://img.shields.io/badge/recognition-on--device-2ea44f)
 ![Free](https://img.shields.io/badge/dictation-free,_no_limits-2ea44f)
@@ -64,7 +64,7 @@ No copying, no switching windows, no voice sent to the cloud.
 
 ## Android
 
-It's a voice keyboard: you dictate right where you normally type. Open a chat, tap the mic, speak — the words land straight in the message.
+It's an offline voice keyboard and a full-fledged meeting assistant (beta). Open a chat, tap the mic, speak and the words land straight in the message; for meetings and lectures, record in the background with speaker separation, local AI summaries and tasks right on your phone.
 
 <div align="center">
 <img src="assets/android-01-en.png" alt="Offline voice typing" width="200">
@@ -74,10 +74,11 @@ It's a voice keyboard: you dictate right where you normally type. Open a chat, t
 </div>
 
 - Dictation from the keyboard is free, with no limits
-- Everything runs on the phone: audio is not saved and never leaves it
+- Everything runs on the phone: audio and meeting recordings never leave your device
 - 99 languages; GigaAM adds commas and capitals to Russian by itself, and the right model is matched to your phone on first launch
-- End-to-end encrypted settings transfer by 6-digit code, pure-black AMOLED theme, 12 ready keyboard looks
-- In Pro: floating button over any field, offline background transcription of shared voice notes up to 30 min, on-device Smart Editor, AI corrector, and voice editing commands
+- End-to-end encrypted settings transfer by 6-digit code, True Black AMOLED theme, 12 ready looks and custom layout profiles
+- **Meeting Assistant (beta, Pro):** background recording with screen off, offline transcription of shared audio files up to 2 hours, speaker separation, local AI summaries, timestamped tasks, full-text search and SRT/VTT export
+- **Also in Pro:** floating button over any field, on-device Smart Text Editor (styles and voice instructions), AI corrector and voice editing commands
 - No ads, no account, no trackers
 
 [How to install it and enable the keyboard, step by step →](https://sweetwhisper.app/en/android/)
@@ -100,7 +101,7 @@ It's a voice keyboard: you dictate right where you normally type. Open a chat, t
 |---|---|---|---|---|
 | **Windows 10/11** · installer | `SweetWhisper-Setup.exe` | 32.4 MB | [download](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe) | [v0.20.16](../../releases/tag/v0.20.16) |
 | **Windows 10/11** · portable | `SweetWhisper-Portable.zip` | 54.6 MB | [download](https://sweetwhisper.app/dl/SweetWhisper-Portable.zip) | [v0.20.16](../../releases/tag/v0.20.16) |
-| **Android 9+** · APK | `SweetWhisper.apk` | 59.0 MB | [download](https://sweetwhisper.app/dl/SweetWhisper.apk) | [android-v3.58](../../releases/tag/android-v3.58) |
+| **Android 9+** · APK | `SweetWhisper.apk` | 63.9 MB | [download](https://sweetwhisper.app/dl/SweetWhisper.apk) | [android-v3.59](../../releases/tag/android-v3.59) |
 
 The site and Releases serve the very same file, byte for byte. The site links always point at the newest build, while [Releases](../../releases) keep older versions and checksums. No sign-up needed.
 
@@ -116,6 +117,7 @@ The site and Releases serve the very same file, byte for byte. The site links al
 | Local AI: cleanup, punctuation, "email", "document", "code" modes | — | ✅ |
 | Translation while dictating | — | ✅ |
 | Audio and video transcription, SRT/VTT subtitles, speaker labels | — | ✅ |
+| Meeting Assistant on Android (beta): background recording, speakers, AI summary, tasks | — | ✅ |
 | Floating dictation button on Android | — | ✅ |
 
 **Pro is a one-time purchase, not a subscription.** One key unlocks Pro on both the computer and the phone. Try it free first: 14 days on the computer, and at least a week plus 200 Pro dictations (up to a month) on the phone. No card, no sign-up. [Price and what's included →](https://sweetwhisper.app/en/buy/)
