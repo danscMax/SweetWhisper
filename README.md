@@ -51,7 +51,11 @@ No copying, no switching windows, no voice sent to the cloud.
 </tr>
 <tr>
 <td width="50%"><img src="assets/desktop-history-en.png" alt="Searchable dictation history"><br><sub><b>Searchable history</b> — everything you dictated stays on your machine</sub></td>
-<td width="50%"><img src="assets/desktop-dark-en.png" alt="Dark theme"><br><sub><b>Three themes</b> — light, cream and dark</sub></td>
+<td width="50%"><img src="assets/desktop-dark-en.png" alt="Dark theme"><br><sub><b>Four themes</b> — light, cream, dark and OLED</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/desktop-meetings-summary-en.png" alt="Meetings workspace: local AI summary and tasks"><br><sub><b>Meetings (Pro): AI summary & tasks</b> — takeaways, decisions and timestamps locally</sub></td>
+<td width="50%"><img src="assets/desktop-meetings-transcript-en.png" alt="Meetings workspace: speaker transcript in dark theme"><br><sub><b>Meetings (Pro): speaker transcript</b> — speaker separation and instant search</sub></td>
 </tr>
 </table>
 
@@ -68,8 +72,8 @@ It's an offline voice keyboard and a full-fledged meeting assistant (beta). Open
 
 <div align="center">
 <img src="assets/android-01-en.png" alt="Offline voice typing" width="200">
-<img src="assets/android-02-en.png" alt="Dictate in any app" width="200">
-<img src="assets/android-03-en.png" alt="Floating button over any field" width="200">
+<img src="assets/android-02-en.png" alt="Offline meeting assistant (beta): AI summary and tasks" width="200">
+<img src="assets/android-03-en.png" alt="Transcript by speaker and instant search" width="200">
 <img src="assets/android-04-en.png" alt="Models for your phone" width="200">
 </div>
 

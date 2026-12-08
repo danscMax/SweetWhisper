@@ -52,7 +52,11 @@
 </tr>
 <tr>
 <td width="50%"><img src="assets/desktop-history.png" alt="История диктовок с поиском"><br><sub><b>История с поиском</b> — всё, что вы надиктовали, хранится только у вас</sub></td>
-<td width="50%"><img src="assets/desktop-dark.png" alt="Тёмная тема"><br><sub><b>Три темы</b> — светлая, кремовая и тёмная</sub></td>
+<td width="50%"><img src="assets/desktop-dark.png" alt="Тёмная тема"><br><sub><b>Четыре темы</b> — светлая, кремовая, тёмная и OLED</sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="assets/desktop-meetings-summary-ru.png" alt="Рабочее пространство Встречи: ИИ-конспект и задачи"><br><sub><b>Встречи (Pro): конспект и задачи</b> — итоги, решения и таймкоды локально</sub></td>
+<td width="50%"><img src="assets/desktop-meetings-transcript-ru.png" alt="Рабочее пространство Встречи: стенограмма по спикерам в тёмной теме"><br><sub><b>Встречи (Pro): стенограмма и спикеры</b> — разделение говорящих и поиск</sub></td>
 </tr>
 </table>
 
@@ -69,8 +73,8 @@
 
 <div align="center">
 <img src="assets/android-01.png" alt="Голосовой ввод без интернета" width="200">
-<img src="assets/android-02.png" alt="Диктовка в любом приложении" width="200">
-<img src="assets/android-03.png" alt="Плавающая кнопка над любым полем" width="200">
+<img src="assets/android-02.png" alt="Помощник по встречам (в тесте): ИИ-конспект и задачи офлайн" width="200">
+<img src="assets/android-03.png" alt="Стенограмма по спикерам и поиск по записи" width="200">
 <img src="assets/android-04.png" alt="Модели под ваш телефон" width="200">
 </div>
 
