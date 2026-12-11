@@ -11,7 +11,7 @@
 **Voice typing for Windows and Android. Speech is recognized right on your device: no internet, no subscription, your voice never leaves it.**
 
 <!-- Badge versions are edited by hand on each release. -->
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0.22.0-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0.22.1-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe)
 [![Android APK](https://img.shields.io/badge/Android_APK-3.60-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper.apk)
 
 ![Offline](https://img.shields.io/badge/recognition-on--device-2ea44f)
@@ -107,8 +107,8 @@ It's an offline voice keyboard and a full-fledged meeting assistant (beta). Open
 
 | Platform | File | Size | From the site | From GitHub |
 |---|---|---|---|---|
-| **Windows 10/11** · installer | `SweetWhisper-Setup.exe` | 35.9 MB | [download](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe) | [v0.22.0](../../releases/tag/v0.22.0) |
-| **Windows 10/11** · portable | `SweetWhisper-Portable.zip` | 52.8 MB | [download](https://sweetwhisper.app/dl/SweetWhisper-Portable.zip) | [v0.22.0](../../releases/tag/v0.22.0) |
+| **Windows 10/11** · installer | `SweetWhisper-Setup.exe` | 35.9 MB | [download](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe) | [v0.22.1](../../releases/tag/v0.22.1) |
+| **Windows 10/11** · portable | `SweetWhisper-Portable.zip` | 52.8 MB | [download](https://sweetwhisper.app/dl/SweetWhisper-Portable.zip) | [v0.22.1](../../releases/tag/v0.22.1) |
 | **Android 9+** · APK | `SweetWhisper.apk` | 64.2 MB | [download](https://sweetwhisper.app/dl/SweetWhisper.apk) | [android-v3.60](../../releases/tag/android-v3.60) |
 
 The site and Releases serve the very same file, byte for byte. The site links always point at the newest build, while [Releases](../../releases) keep older versions and checksums. No sign-up needed.
