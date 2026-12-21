@@ -12,7 +12,7 @@
 
 <!-- Badge versions are edited by hand on each release. -->
 [![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0.25.1-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe)
-[![Android APK](https://img.shields.io/badge/Android_APK-3.61-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper.apk)
+[![Android APK](https://img.shields.io/badge/Android_APK-3.62-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper.apk)
 
 ![Offline](https://img.shields.io/badge/recognition-on--device-2ea44f)
 ![Free](https://img.shields.io/badge/dictation-free,_no_limits-2ea44f)
@@ -109,7 +109,7 @@ It's an offline voice keyboard and a full-fledged meeting assistant (beta). Open
 |---|---|---|---|---|
 | **Windows 10/11** · installer | `SweetWhisper-Setup.exe` | 34.5 MB | [download](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe) | [v0.25.1](../../releases/tag/v0.25.1) |
 | **Windows 10/11** · portable | `SweetWhisper-Portable.zip` | 46.4 MB | [download](https://sweetwhisper.app/dl/SweetWhisper-Portable.zip) | [v0.25.1](../../releases/tag/v0.25.1) |
-| **Android 9+** · APK | `SweetWhisper.apk` | 64.9 MB | [download](https://sweetwhisper.app/dl/SweetWhisper.apk) | [android-v3.61](../../releases/tag/android-v3.61) |
+| **Android 9+** · APK | `SweetWhisper.apk` | 64.9 MB | [download](https://sweetwhisper.app/dl/SweetWhisper.apk) | [android-v3.62](../../releases/tag/android-v3.62) |
 
 The site and Releases serve the very same file, byte for byte. The site links always point at the newest build, while [Releases](../../releases) keep older versions and checksums. No sign-up needed.
 
@@ -128,7 +128,7 @@ The site and Releases serve the very same file, byte for byte. The site links al
 | Meeting Assistant on Android (beta): background recording, speakers, AI summary, tasks | — | ✅ |
 | Floating dictation button on Android | — | ✅ |
 
-**Pro is a one-time purchase, not a subscription.** One key unlocks Pro on both the computer and the phone. Try it free first: 14 days on the computer, and at least a week plus 200 Pro dictations (up to a month) on the phone. No card, no sign-up. [Price and what's included →](https://sweetwhisper.app/en/buy/)
+**Pro is a one-time purchase, not a subscription.** One key unlocks Pro on both the computer and the phone. Try it free first: 14 days on both the computer and the phone. No card, no sign-up. [Price and what's included →](https://sweetwhisper.app/en/buy/)
 
 ## System requirements
 
