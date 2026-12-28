@@ -11,8 +11,8 @@
 **Voice typing for Windows and Android. Speech is recognized right on your device: no internet, no subscription, your voice never leaves it.**
 
 <!-- Badge versions are edited by hand on each release. -->
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0.25.1-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe)
-[![Android APK](https://img.shields.io/badge/Android_APK-3.62-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper.apk)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-0.26.0-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe)
+[![Android APK](https://img.shields.io/badge/Android_APK-3.63-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://sweetwhisper.app/dl/SweetWhisper.apk)
 
 ![Offline](https://img.shields.io/badge/recognition-on--device-2ea44f)
 ![Free](https://img.shields.io/badge/dictation-free,_no_limits-2ea44f)
@@ -107,9 +107,9 @@ It's an offline voice keyboard and a full-fledged meeting assistant (beta). Open
 
 | Platform | File | Size | From the site | From GitHub |
 |---|---|---|---|---|
-| **Windows 10/11** · installer | `SweetWhisper-Setup.exe` | 34.5 MB | [download](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe) | [v0.25.1](../../releases/tag/v0.25.1) |
-| **Windows 10/11** · portable | `SweetWhisper-Portable.zip` | 46.4 MB | [download](https://sweetwhisper.app/dl/SweetWhisper-Portable.zip) | [v0.25.1](../../releases/tag/v0.25.1) |
-| **Android 9+** · APK | `SweetWhisper.apk` | 64.9 MB | [download](https://sweetwhisper.app/dl/SweetWhisper.apk) | [android-v3.62](../../releases/tag/android-v3.62) |
+| **Windows 10/11** · installer | `SweetWhisper-Setup.exe` | 34.5 MB | [download](https://sweetwhisper.app/dl/SweetWhisper-Setup.exe) | [v0.26.0](../../releases/tag/v0.26.0) |
+| **Windows 10/11** · portable | `SweetWhisper-Portable.zip` | 46.4 MB | [download](https://sweetwhisper.app/dl/SweetWhisper-Portable.zip) | [v0.26.0](../../releases/tag/v0.26.0) |
+| **Android 9+** · APK | `SweetWhisper.apk` | 64.9 MB | [download](https://sweetwhisper.app/dl/SweetWhisper.apk) | [android-v3.63](../../releases/tag/android-v3.63) |
 
 The site and Releases serve the very same file, byte for byte. The site links always point at the newest build, while [Releases](../../releases) keep older versions and checksums. No sign-up needed.
 
